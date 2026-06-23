@@ -1,0 +1,17 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.1
+pydantic-settings==2.2.1
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+python-dotenv==1.0.1
+aiofiles==23.2.1
+httpx==0.27.0
+pydub==0.25.1
+ffmpeg-python==0.2.0
+tqdm==4.66.4
+
+# Yerel Whisper (STT) — OpenAI API gerektirmez
+openai-whisper==20231117
+torch==2.3.1
